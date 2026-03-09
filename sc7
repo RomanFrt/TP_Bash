@@ -1,0 +1,42 @@
+#!/bin/bash
+
+
+if [ $# -eq 0 ]
+then
+    echo "Entrez la note: "
+    read param1
+fi
+
+
+if [ $param1 -ge 0 ] && [ $param1 -lt 8 ]
+then
+    echo "médiocre"
+    exit 0
+fi
+
+
+if [ $param1 -ge 8 ] && [ $param1 -lt 12 ]
+then
+    echo "moyen"
+    exit 0
+fi
+
+
+if [ $param1 -ge 12 ] && [ $param1 -lt 14 ]
+then
+    echo "assez bien"
+    exit 0
+fi
+
+if [ $param1 -ge 14 ] && [ $param1 -le 16 ]
+then
+    echo "bien"
+    exit 0
+fi
+
+if [ $param1 -gt 16 ] && [ $param1 -le 20 ]
+then
+    echo "très bien"
+    exit 0
+fi
+

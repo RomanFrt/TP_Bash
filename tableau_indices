@@ -1,0 +1,42 @@
+#!/bin/bash
+
+echo "reponse 0:"
+realisateurs=([0]="Burton" [1]="Tarantino" [3]="Kubrik")
+
+echo "reponse 1:"
+echo "${realisateurs[1]}"
+
+
+
+echo "reponse 2:"
+realisateurs[2]="Lynch"
+realisateurs+=("Scorcese")
+
+
+echo "reponse 3:"
+echo ${!realisateurs[@]}
+
+
+echo "reponse 4:"
+echo ${realisateurs[@]}
+
+
+echo "reponse 5:"
+unset realisateurs[3]
+
+
+echo "reponse 6:"
+echo ${#realisateurs[@]}
+
+
+echo "reponse 7:"
+f1="Spielberg"
+realisateurs[5]=$f1
+
+echo "reponse 8:"
+echo ${realisateurs[@]}
+
+
+echo "reponse 9:"
+
+

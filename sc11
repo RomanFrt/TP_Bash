@@ -1,0 +1,10 @@
+#!/bin/bash
+
+
+
+params=$(ls)
+
+for param in "$params" 
+do
+    echo "$param"
+done

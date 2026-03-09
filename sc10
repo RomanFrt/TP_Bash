@@ -1,0 +1,14 @@
+#!/bin/bash
+
+
+declare -A semaines="Lundi Mardi Mercredi Jeudi Vendredi Samedi Dimanche"
+
+for jour in "${!semaines[@]}"
+do
+    echo "${semaines[$jour]}"
+done
+
+
+for jour in Lundi Mardi Mercredi Jeudi Vendredi Samedi Dimanche; do
+    echo "$jour"
+done 

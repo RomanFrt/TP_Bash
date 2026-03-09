@@ -1,0 +1,50 @@
+#!/bin/bash
+
+if [ "$#" -lt 1 ]; then
+    echo "mettre: $0 fichier1 [fichier2 ...]"
+    exit 1
+fi
+
+read -p "nouveau nom : " -r nom
+if [ -z "$nom" ]; then
+    echo "nom vide"
+    exit 2
+fi
+
+
+a_rename=()
+n=1
+
+for f in "$@"; do
+    if [ ! -e "$f" ]; then
+        echo "$f : fichier inexistant"
+        continue
+    fi
+
+    if [ -d "$f" ]; then
+        echo "$f n'est pas renomme"
+        continue
+    fi
+
+    if [ ! -f "$f" ]; then
+        echo "$f : type de fichier non supporte"
+        continue
+    fi
+
+    a_rename+=("$f")
+done
+
+for f in "${a_rename[@]}"; do
+    new_name="${nom}.${n}"
+    if [ -e "$new_name" ]; then
+        echo "$f : impossible de renommer en $new_name (cible existe)"
+        continue
+    fi
+
+    if mv -- "$f" "$new_name"; then
+        echo "$f est renomme en $new_name"
+        n=$((n+1))
+    else
+        echo "$f : echec du renommage"
+    fi
+done

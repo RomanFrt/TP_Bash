@@ -1,0 +1,40 @@
+#!/bin/bash
+
+
+echo "reponse 9:"
+declare -A poetes=([Prevert]=Spectacle [Verlaine]=Sagesse [Rimbaud]=Voyelles)
+
+
+echo "reponse 10:"
+echo ${poetes[Rimbaud]}
+
+
+echo "reponse 11:"
+echo ${!poetes[@]}
+
+echo "reponse 12:"
+echo ${poetes[@]}
+
+
+echo "reponse 13:"
+poetes[Baudelaire]=Lettres
+poetes[Queneau]=Maigrir
+
+
+echo "reponse 14:"
+unset poetes[Verlaine]
+
+
+echo "reponse 15:"
+echo ${#poetes[@]}
+
+
+
+echo "reponse 16:"
+nomuti="utilisateur = $USER"
+echo "$nomuti"
+
+
+echo "reponse 17:"
+jour=`date`
+echo "$jour"

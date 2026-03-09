@@ -1,0 +1,24 @@
+#!/bin/bash
+
+
+params=(*)
+
+for param in "${params[@]}" 
+do
+    if [ -d "$param" ]; then
+        type="repertoire"
+    elif [ -f "$param" ]; then
+        type="fichier normal"
+    elif [ -c "$param" ]; then
+        type="caractere special"
+    elif [ -b "$param" ]; then
+        type="fichier special bloc"
+    elif [ -p "$param" ]; then
+        type="tube nommé"
+    elif [ -h "$param" ]; then
+        type="lien symbolique"
+    else
+        type="autre"
+    fi
+    echo "$param est un $type"
+done

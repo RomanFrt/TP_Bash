@@ -1,0 +1,44 @@
+#!/bin/bash
+
+while true 
+do
+echo "-----------------------------------"
+echo "Choisissez une option parmi les suivantes :"
+echo "1. Afficher la liste des utilisateurs connectés"
+echo "2. Afficher les processus en cours d'exécution"
+echo "3. Afficher les informations sur l'environnement utilisateur"
+echo "4. Quitter le script"
+echo "Entrez votre choix (1-4) :"
+read choice
+
+
+case "$choice" in
+    ("1")
+    echo "liste des utilisateurs connectés:"
+        who
+        echo " "
+        ;;
+    ("2")
+    echo "processus en cours d'exécution:"
+        ps
+        echo " "
+        ;;
+    ("3")
+    echo "informations sur l'environnement utilisateur:"
+        echo $USERNAME
+        echo $HOME
+        echo $PWD
+        echo $SHELL
+        echo " "
+        ;;
+    ("4")
+        echo "au revoir!"
+        exit 1
+        break
+        ;;
+(*)
+        echo "reponse incorrecte"
+        
+
+esac
+done

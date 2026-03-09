@@ -1,0 +1,23 @@
+#!/bin/bash
+
+
+
+params=(*)
+
+
+compteur_repertoire=0
+compteur_fichier=0
+
+
+for param in "${params[@]}" 
+do
+    if [ -f "$param" ]; then
+        compteur_fichier=$((compteur_fichier + 1))
+    
+    elif [ -d "$param" ]; then
+        compteur_repertoire=$((compteur_repertoire + 1))
+    fi
+done
+
+echo "Le nombre de fichiers ordinaires est : $compteur_fichier"
+echo "Le nombre de repertoires est : $compteur_repertoire"

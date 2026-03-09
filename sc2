@@ -1,0 +1,7 @@
+#! /bin/bash 
+
+echo "nom : ${0}"
+echo "nombres de paramètres : ${#} "
+echo "liste des paramètres : ${@} "
+
+

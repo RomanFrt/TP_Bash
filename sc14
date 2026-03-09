@@ -1,0 +1,39 @@
+#!/bin/bash
+
+
+
+if [ "$#" -gt 1 ]; then
+    echo "Nombre de paramètres incorrect"
+    exit 1
+fi
+
+if [ "$#" -eq 1 ]; then
+    cible="$1"
+else
+    cible="."
+fi
+
+if [ ! -d "$cible" ]; then
+    echo "type de paramètre incorrect"
+    exit 2
+fi
+
+
+params=( "$cible"/* )
+
+compteur_repertoire=0
+compteur_fichier=0
+
+
+for param in "${params[@]}" 
+do
+    if [ -f "$param" ]; then
+        compteur_fichier=$((compteur_fichier + 1))
+    
+    elif [ -d "$param" ]; then
+        compteur_repertoire=$((compteur_repertoire + 1))
+    fi
+done
+
+echo "Le nombre de fichiers ordinaires est : $compteur_fichier"
+echo "Le nombre de repertoires est : $compteur_repertoire"

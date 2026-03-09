@@ -1,0 +1,26 @@
+#!/bin/bash
+
+# Verification qu'il y a bien 2 parametres
+if [ $# -ne 2 ]; then
+    echo "mettre: $0 fichier_lettres fichier_chiffres"
+    exit 1
+fi
+
+FICHIER1="$1"
+FICHIER2="$2"
+POUBELLE="poubelle"
+
+echo "Ecrivez ici :"
+IFS= read ligne
+
+# Verif lettre 
+if echo "$ligne" | grep -q "[a-zA-Z]"; then
+    echo "$ligne" >> "$FICHIER1"
+
+# Verif chiffre
+elif echo "$ligne" | grep -q "[0-9]"; then
+    echo "$ligne" > "$FICHIER2"
+
+else
+    echo "$ligne" > "$POUBELLE"
+fi

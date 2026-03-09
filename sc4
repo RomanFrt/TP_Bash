@@ -1,0 +1,51 @@
+#!/bin/bash
+
+if [ $# -ne 3 ] && [ $# -ne 0 ]
+then
+    echo "Nombre incorrect de paramètres"
+    exit 1
+fi
+
+
+if [ $# -eq 0 ]
+then
+    echo "Entrez le premier paramètre: "
+    read param1
+    echo "Entrez le deuxième paramètre: "
+    read param2
+    echo "Entrez le troisième paramètre: "
+    read param3
+    else
+    param1=$1
+    param2=$2
+    param3=$3
+fi
+
+
+
+
+if [ "$param1" = "$param2" ] && [ "$param2" = "$param3" ]; 
+then
+    echo "$param1, $param2 et $param3 sont identiques"
+    exit 1
+fi
+
+if [ "$param1" = "$param2" ]; 
+then
+    echo "Le premier paramètre $param1 est identique au deuxième $param2 mais différent du troisième $param3"
+    exit 1
+fi
+
+if [ "$param1" = "$param3" ]; 
+then
+    echo "Le $er paramètre $param1 est identique au troisième $param3 mais différent du deuxième $param2"
+    exit 1
+fi
+
+if [ "$param2" = "$param3" ]; 
+then
+    echo "Le d$me paramètre $param2 est identique au troisième $param3 mais différent du premier $param1"
+    exit 1
+fi
+
+echo "Les trois paramètres sont différents"

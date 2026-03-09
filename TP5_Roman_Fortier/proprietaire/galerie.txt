@@ -1,0 +1,44 @@
+chambre1
+Tout comfort avec grand lit
+
+chambre2
+Tout comfort avec deux lits séparés
+
+chambre3
+Tout comfort avec grand lit
+
+chambre4
+Tout comfort avec grand lit
+
+chambre5
+Tout comfort avec grand lit
+
+serviettes
+Les serviettes sont fournies gratuitement
+
+petit_dej
+Le petit déjeuner est servi de 6h à 10h
+
+salon_jardin
+Le salon de jardin est à votre disposition
+
+exterieur1
+Vue sur l'établissement
+
+exterieur2
+Vue sur la piscine
+
+exterieur3
+Vue sur l'espace détente
+
+exterieur4
+Vue sur les chaises et la piscine
+
+piscine
+La piscine est à votre disposition pendant la haute saison
+
+boulogne1
+Visitez la vieille ville de Boulogne sur mer
+
+boulogne2
+Vue sur le Beffroi de Boulogne sur mer

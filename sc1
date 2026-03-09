@@ -1,0 +1,8 @@
+#!/bin/bash
+
+echo "Date : $(date)"
+echo "Nom d'utilisateur : $USER"
+echo "Nom du groupe : $(id -gn)"
+echo "Répertoire courant : $(pwd)"
+echo "Répertoire de connexion : $HOME"
+

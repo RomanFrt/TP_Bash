@@ -1,0 +1,32 @@
+#!/bin/bash
+
+
+reponse=$(( RANDOM % 100 + 1 ))
+tentative=0
+
+
+
+echo "Bienvenue dans le Juste Prix !"
+echo "Vous devez deviner un nombre entre 1 et 100."
+
+for (( i=1; i<=10; i++ ))
+do
+    echo "Entrez votre proposition : "
+    read proposition
+
+    tentative=$(( tentative + 1 )) 
+     
+    if [ $proposition -lt $reponse ]
+    then
+        echo "C'est plus !"
+    elif [ $proposition -gt $reponse ]
+    then
+        echo "C'est moins !"
+    else
+        echo "Felicitations ! Vous avez trouve le nombre mystere en $tentative essais."
+        exit 0
+    fi
+done
+
+echo "plus aucun essais. Le nombre mystere etait $reponse."
+exit 0

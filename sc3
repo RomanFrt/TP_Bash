@@ -1,0 +1,33 @@
+#!/bin/bash
+
+if [ $# -ne 3 ]; 
+then
+    echo "il manque un paramètre"
+    exit 1
+fi
+
+if [ "$1" = "$2" ] && [ "$2" = "$3" ]; 
+then
+    echo "$1, $2 et $3 sont identiques"
+    exit 0
+fi
+
+if [ "$1" = "$2" ]; 
+then
+    echo "Le premier paramètre $1 est identique au deuxième $2 mais différent du troisième $3"
+    exit 0
+fi
+
+if [ "$1" = "$3" ]; 
+then
+    echo "Le premier paramètre $1 est identique au troisième $3 mais différent du deuxième $2"
+    exit 0
+fi
+
+if [ "$2" = "$3" ]; 
+then
+    echo "Le deuxième paramètre $2 est identique au troisième $3 mais différent du premier $1"
+    exit 0
+fi
+
+echo "Les trois paramètres sont différents"

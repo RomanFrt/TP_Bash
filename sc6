@@ -1,0 +1,13 @@
+#!/bin/bash
+
+if [ $# -eq 0 ] 
+then
+    echo "aucun parametre fourni"
+    exit 0
+fi
+
+
+for param in "$@"
+do
+    echo "$param"
+done
